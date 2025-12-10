@@ -1,0 +1,299 @@
+/* =========================================================
+   GLOBAL BASE
+========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Satoshi", sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+/* Global Containers */
+section {
+    display: flex;
+    min-height: 100vh;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================================================
+   SIGN-IN PAGE
+========================================================= */
+.signin .left-image {
+    width: 50%;
+    height: 100vh;
+    background: url(../images/loginimg.png) center/cover no-repeat;
+}
+
+.signin .login-form {
+    width: 40%;
+    margin: auto;
+    padding: 3rem;
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.signin .big-text {
+    font-size: 3.3rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.signin .login-form label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.signin form input {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #000;
+    margin-bottom: 1.5rem;
+}
+
+.signin .log-btn {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 10px;
+    background: #000;
+    color: #fff;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* =========================================================
+   SIGN-UP PAGE
+========================================================= */
+.signup .left-image {
+    width: 50%;
+    height: 100vh;
+    background: url(../images/loginimg.png) center/cover no-repeat;
+}
+.signup .login-form {
+    width: 45%;
+    margin: auto;
+    padding: 3rem;
+    background: #fafafa;
+    border-radius: 1rem;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+.signup .big-text {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.signup .name-row,
+.signup .contact-row {
+    display: flex;
+    gap: 1rem;
+}
+.signup form input {
+    padding: 1rem;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* =========================================================
+   PRODUCT DETAIL PAGE
+========================================================= */
+.pr-main {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5%;
+    gap: 3rem;
+}
+.product-detail-img {
+    width: 50%;
+}
+.product-info {
+    width: 50%;
+}
+.pr-name {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.rate {
+    display: flex;
+    align-items: center;
+    color: #555;
+    margin-bottom: 1rem;
+}
+.pr-detail-price {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.discount {
+    background: #ff333325;
+    color: #ff3333;
+    padding: .7rem 1.2rem;
+    border-radius: 30px;
+}
+.product-description {
+    font-size: 1rem;
+    color: #555;
+    width: 90%;
+    margin: 1rem 0;
+}
+.bot {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.quantiy {
+    background: #f0f0f0;
+    padding: .8rem 1.5rem;
+    border-radius: 30px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.add-cart-btn {
+    background: #000;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    width: 100%;
+}
+
+/* =========================================================
+   CART PAGE
+========================================================= */
+.cart-container {
+    display: flex;
+    gap: 2rem;
+}
+.cart-items {
+    width: 65%;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+.cart-summary {
+    width: 30%;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+/* =========================================================
+   CHECKOUT PAGE
+========================================================= */
+.info-container {
+    display: flex;
+    gap: 2rem;
+}
+.check-form {
+    flex: 1;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+}
+.purchasing-btn {
+    background: #000;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* =========================================================
+   BRANDS PAGE
+========================================================= */
+.brands-list {
+    margin: 4rem 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+}
+.brand-item {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+}
+
+/* =========================================================
+   ORDER CONFIRMATION
+========================================================= */
+.order-confirmation {
+    text-align: center;
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+@media (max-width: 700px) {
+
+    /* SIGN-IN & SIGN-UP */
+    .signin .left-image,
+    .signup .left-image {
+        display: none;
+    }
+    .signin .login-form,
+    .signup .login-form {
+        width: 90%;
+        margin: 3rem auto;
+        padding: 2rem;
+    }
+
+    /* PRODUCT PAGE */
+    .pr-main {
+        flex-direction: column;
+    }
+    .product-detail-img,
+    .product-info {
+        width: 100%;
+    }
+
+    /* CART */
+    .cart-container {
+        flex-direction: column;
+    }
+    .cart-items,
+    .cart-summary {
+        width: 100%;
+    }
+
+    /* CHECKOUT */
+    .info-container {
+        flex-direction: column;
+    }
+    .check-form {
+        width: 100%;
+    }
+
+    /* BRANDS */
+    .brand-item {
+        height: 20vh;
+    }
+
+    /* TABLES */
+    table thead { display: none; }
+    table, tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+}
